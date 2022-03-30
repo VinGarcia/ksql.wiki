@@ -1,6 +1,8 @@
-## Benchmark Comparison
+These benchmarks were created to compare ksql with existing tools
+in order to both inform the development of the project and also
+show that whether it is an efficient and competitive tool or not.
 
-The results of the benchmark are good:
+The results of the benchmark are very good:
 they show that ksql is in practical terms,
 as fast as sqlx which was our goal from the start.
 

@@ -45,7 +45,7 @@ it easy to change the actual technology used.
 
 > Note however that KSQL does not attempt to allow your code
 > to work with multiple underlying databases with no changes
-> on your SQL queries, you will still need to use the repository pattern.
+> on your SQL queries, you still need to use the repository pattern.
 
 Currently, we already support the following databases:
 

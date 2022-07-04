@@ -1,6 +1,6 @@
 Welcome to the KSQL wiki!
 
-# KSQL or *Keep it Simple* SQL library
+# KSQL the *Keep it Simple* SQL library
 
 KSQL was created to offer an actually simple and satisfactory tool
 for interacting with SQL Databases in Golang.

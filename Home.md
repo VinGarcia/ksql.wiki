@@ -40,20 +40,20 @@ Some special use-cases also have some special support:
 
 **Supported Drivers:**
 
-ksql is well decoupled from its backend implementation which makes
+KSQL is well decoupled from its backend implementation which makes
 it easy to change the actual technology used.
 
 > Note however that KSQL does not attempt to allow your code
 > to work with multiple underlying databases with no changes
-> on your SQL queries, for that you still need to use the repository pattern.
+> on your SQL queries, you will still need to use the repository pattern.
 
-Currently we already support the following databases:
+Currently, we already support the following databases:
 
 - Using the `database/sql` as the backend we support the following drivers:
   - `"sqlite3"`
   - `"mysql"`
   - `"sqlserver"`
-- For Postgres we work on top of `pgx` (actually `pgxpool`) which
+- For Postgres, we work on top of `pgx` (actually `pgxpool`) which
   is a lot faster for Postgres databases.
 
 If you need a new `database/sql` driver or backend adapter included

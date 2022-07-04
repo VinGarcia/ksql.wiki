@@ -1,3 +1,5 @@
+> First and foremost, if performance is important for you, please also check [our Benchmarks on the README file](https://github.com/VinGarcia/ksql#benchmark-comparison).
+
 ## Why KSQL and not SQLX, PGX, or GORM?
 
 ### Low-level tools:

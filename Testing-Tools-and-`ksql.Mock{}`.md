@@ -1,5 +1,3 @@
-## Testing Examples & `ksql.Mock`
-
 `ksql.Mock` is a simple mock that is available out of the box for the `ksql.Provider` interface.
 
 For each of the methods available on the interface, this Mock has a function attribute with the same

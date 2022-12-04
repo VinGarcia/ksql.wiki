@@ -9,7 +9,22 @@ A KSQL modifier is a special tag you can add to any of the attributes of your st
 KSQL comes with a few built-in Modifiers and an API for creating your own modifiers if necessary.
 These will be discussed in more detail in the next sections.
 
-Applying a Modifier to a struct attribute will cause KSQL to use this modifier when Inserting, Updating and Querying that field.
+Here is an example of how a `User` struct might look like when using some of these modifiers:
+
+```golang
+type User struct {
+	ID   uint   `ksql:"id"`
+	Name string `ksql:"name"`
+	Age  int    `ksql:"age"`
+
+	Address Address `ksql:"address,json"`
+
+	UpdatedAt time.Time `ksql:"updated_at,timeNowUTC"`
+	CreatedAt time.Time `ksql:"created_at,timeNowUTC/skipUpdates"`
+}
+```
+
+Applying a Modifier to a struct attribute will cause KSQL to use this modifier when Inserting, Updating, and Querying that field.
 
 A Modifier can therefore be used for:
 
@@ -30,21 +45,6 @@ Modifiers improve on the `Valuer`/`Scanner` feature provided by the standard lib
 - `timeNowUTC/skipUpdates`: Does the same as the above but only on insertions, during Updates attributes marked with this modifier will be completely ignored. This is useful for `CreatedAt` fields where you only want them to be set once when first creating the record.
 - `skipUpdates`: Will ignore fields on updates.
 - `skipInserts`: Will ignore fields on inserts.
-
-Here is an example of how a `User` struct might look like using some of these modifiers:
-
-```golang
-type user struct {
-	ID   uint   `ksql:"id"`
-	Name string `ksql:"name"`
-	Age  int    `ksql:"age"`
-
-	Address Address `ksql:"address,json"`
-
-	UpdatedAt time.Time `ksql:"updated_at,timeNowUTC"`
-	CreatedAt time.Time `ksql:"created_at,timeNowUTC/skipUpdates"`
-}
-```
 
 ### Registering new Modifiers
 

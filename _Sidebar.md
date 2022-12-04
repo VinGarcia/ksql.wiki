@@ -3,8 +3,12 @@
 - [Comparing KSQL with Other Tools](https://github.com/VinGarcia/ksql/wiki/Comparing-KSQL-with-Other-Tools)
 - [Examples](https://github.com/VinGarcia/ksql/tree/master/examples)
 
-### Advanced Features
+### Features
+
 - [Querying in Chunks for Big Queries](https://github.com/VinGarcia/ksql/wiki/Querying-in-Chunks-for-Big-Queries)
+- [Understanding KSQL Modifiers](https://github.com/VinGarcia/ksql/wiki/Modifiers)
+
+### Advanced Features
 - [Avoiding Code Duplication with the SELECT Builder](https://github.com/VinGarcia/ksql/wiki/Avoiding-Code-Duplication-with-the-Select-Builder)
 - [Reusing Existing Structs on Queries with JOINs](https://github.com/VinGarcia/ksql/wiki/Reusing-Existing-Structs-on-Queries-with-JOINs)
 

@@ -37,8 +37,8 @@ type User struct {
 ```
 
 > Please note that each attribute can only accept **one and only one** modifier at most.
-> So where I use `timeNowUTC/skipUpdates` in the example above I am not using
-> a special syntax, that's just the full name of the modifier.
+> So where we see `timeNowUTC/skipUpdates` in the example above it's not
+> a special syntax, that's the full name of the modifier.
 >
 > It is a long name, but the idea is to make it as descriptive as possible
 > for avoiding interpretation mistakes.

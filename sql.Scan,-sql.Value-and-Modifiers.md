@@ -10,11 +10,11 @@ A KSQL modifier is a special tag you can add to any of the attributes of your st
 `ksql:"column_name,json"`
 ```
 
-### Why Modifiers?
+KSQL Modifiers play a similar role to the `sql.Scanner` and `sql.Valuer` interfaces giving you an easier way of having a custom serialization behavior for a specific attribute whenever you read or write it to/from the database.
 
-KSQL Modifiers play a similar role to the `sql.Scanner` and `sql.Valuer` interfaces: It gives you an easier way of having a custom serialization behavior for a specific attribute whenever you read/write it from/to the database.
+The important difference is: KSQL Modifiers are reusable.
 
-The important difference is that it is more reusable: A single modifier can be reused in many different attributes of different types, while in a similar situation, an implementation of the `Scan` and `Value` methods would need to be provided for each type of attribute.
+A single KSQL Modifier can be used in many different attributes of different types, which means we can actually provide a few built-in Modifiers that are very useful.
 
 ### Using KSQL Modifiers
 

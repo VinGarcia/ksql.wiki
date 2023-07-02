@@ -40,8 +40,8 @@ type User struct {
 > So where you see `timeNowUTC/skipUpdates` in the example above it's not
 > a special syntax, that's the full name of the modifier.
 >
-> It is a long name, but the idea is to make it as descriptive as possible
-> for avoiding interpretation mistakes.
+> The name is long, but every built-in Modifier will have an extremely descriptive name
+> so it's hard to misinterpret it.
 
 Applying a Modifier to a struct attribute will cause KSQL to use this modifier when Inserting, Updating, and Querying that field.
 

@@ -43,9 +43,10 @@ Some special use-cases also have some special support:
 KSQL is well decoupled from its backend implementation which makes
 it easy to change the actual technology used.
 
-> Note however that KSQL does not attempt to allow your code
-> to work with multiple underlying databases with no changes
-> on your SQL queries, you still need to use the repository pattern.
+> Note however that different backend drivers for different databases
+> will expect slightly different SQL dialects and also support different features.
+> KSQL does not try to normalize this behavior, we just
+> forward the query and params to the backend driver.
 
 Currently, we already support the following databases:
 

@@ -43,10 +43,10 @@ Some special use-cases also have some special support:
 KSQL is well decoupled from its backend implementation which makes
 it easy to change the actual technology used.
 
-> Note however that different backend drivers for different databases
-> will expect slightly different SQL dialects and also support different features.
-> KSQL does not try to normalize this behavior, we just
-> forward the query and params to the backend driver.
+> Note: different backend drivers (e.g. one for Postgres, another for Mysql),
+> might expect different SQL dialects and/or support different input types.
+> KSQL only forwards the query, params and scan values to these drivers, and
+> makes no attempt at hiding these differences.
 
 Currently, we already support the following databases:
 

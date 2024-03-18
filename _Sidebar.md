@@ -6,7 +6,7 @@
 ### Features
 
 - [Querying in chunks for big queries](https://github.com/VinGarcia/ksql/wiki/Querying-in-Chunks-for-Big-Queries)
-- [sql.Scan, sql.Value and Modifiers](https://github.com/VinGarcia/ksql/wiki/sql.Scan,-sql.Value-and-Modifiers)
+- [Modifiers, sql.Scan and sql.Value](https://github.com/VinGarcia/ksql/wiki/sql.Scan,-sql.Value-and-Modifiers)
 - [PGx support](https://github.com/VinGarcia/ksql/wiki/PGX-Support)
 
 ### Advanced Features

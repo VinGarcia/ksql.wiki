@@ -75,20 +75,28 @@ func init() {
 	ksqlmodifiers.RegisterAttrModifier("my_modifier_name", ksqlmodifiers.AttrModifier{
 		// Set SkipInserts to true if you want this modifier to
 		// cause the field to be ignored on inserts.
-		SkipInserts: false,
+		SkipOnInsert: false,
 
 		// Set SkipUpdates to true if you want this modifier to
 		// cause the field to be ignored on updates.
-		SkipUpdates: false,
-	
+		SkipOnUpdate: false,
+
+		// Set Nullable to true if you want this modifier to set
+		// db columns to NULL when the field is a NULL pointer,
+		// instead of ignoring it like what is the default on
+		// Insert and Patch operations.
+		Nullable: false,
+
 		Scan: func(ctx context.Context, opInfo ksqlmodifiers.OpInfo, attrPtr interface{}, dbValue interface{}) error {
 			// Read the dbValue, modify it and then save it
 			// into the attrPtr argument using reflection if necessary.
+			return nil
 		},
 
 		Value: func(ctx context.Context, opInfo ksqlmodifiers.OpInfo, inputValue interface{}) (outputValue interface{}, _ error) {
 			// Read the inputValue, modify it and then
 			// return it so the database can save it.
+			return nil, nil
 		},
 	})
 }
